@@ -1,0 +1,98 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    color: white;
+}
+
+body {
+    background: black;
+    font-family: "Luckiest Guy", cursive;
+}
+
+canvas {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(100vw, calc(100vh * 1366 / 768));
+    height: min(100vh, calc(100vw * 768 / 1366));
+    transform: translate(-50%, -50%);
+    display: block;
+    background: black;
+}
+
+#remoteVideo {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    object-fit: fill;
+    background: black;
+    z-index: 5;
+}
+
+#networkLobby {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 20;
+}
+
+.network-card {
+    width: min(560px, 90vw);
+    padding: 32px;
+    text-align: center;
+    border: 5px solid black;
+    background: rgba(60, 60, 60, 0.94);
+    box-sizing: border-box;
+}
+
+.network-card h1,
+.network-card p,
+#networkBanner {
+    margin: 0 0 16px 0;
+    color: white;
+    text-shadow: -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black, 2px 2px 0 black;
+}
+
+.network-card button,
+.network-card input {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px 16px;
+    border: 4px solid black;
+    box-sizing: border-box;
+    font-family: "Luckiest Guy", cursive;
+    font-size: 24px;
+}
+
+.network-card button {
+    cursor: pointer;
+    background: #d5d5d5;
+}
+
+.network-card input {
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#networkBanner {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 18px;
+    border: 4px solid black;
+    background: rgba(45, 45, 45, 0.88);
+    z-index: 25;
+}
+
+.hidden {
+    display: none !important;
+}
